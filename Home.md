@@ -98,6 +98,8 @@ Back of the RTC shield
 
 ### Shroud construction
 
+A shroud is used to control for the ambient light so it doesn't interfere with the light intenside measurements. The following shroud will work with many flashlight types that use a single AA or AAA battery. Note that the inside diameter of a 1/2" PVC cap is about 13/16 inches (21.3 mm). PVC caps have the advantages of being easy to work with, low-cost, and readily available. Different-sized PVC caps might be substituted for differently-sized flashlights.
+
 1. Crimp pins on two leads.
 
 2. Insert the pins inside the female connector. Do this according to which of these are supposed to be for the cathode and anode of the photodiode, and keep track of them for the next steps.
@@ -118,7 +120,7 @@ Back of the RTC shield
 
 <img src="https://github.com/oelgern/xlt9k/wiki/images/barrel.jpg" width=480>
 
-Final shroud assembly
+Looking inside the barrel of the constructed shroud
 
 ### Final assembly
 
@@ -145,6 +147,8 @@ Note: Be careful when assembling the shields together as the pins can be easily 
 5. Open the sketch in the Arduinon IDE.
 
 6. Upload the sketch to the Arduino.
+
+Your XLT9K is now ready to be used. See the "Usage" section above for an example procedure.
 
 ---
 
