@@ -10,7 +10,7 @@ Timer display shown with a recorded illumination time
 
 ## Why
 
-Have you ever needed a high precision light timer to measure how long an LED flashlight can shina a light? Of course you have!
+Have you ever needed a high precision light timer to measure how long an LED flashlight can shine a light? Of course you have!
 
 The growing scientific field of battery-life measurement--by means of measuring the time an LED flashlight can produce a certain intensity of light using a fresh battery--has given rise to the need of a light timer. The eXtreme Light Timer 9000 meets the requirements of scientists measuring battery-life in this manner:
  * Configurable start and stop intensities
